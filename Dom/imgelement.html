@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box">
+    <img id="old" src="img.webp">
+</div>
+
+<button onclick="changeImage()">change</button>
+
+<script>
+    function changeImage() {
+
+        let box = document.getElementById("box");
+        let oldImg = document.getElementById("old");
+
+        let newImg = document.createElement("img");
+        newImg.src = "img 2.jpg";
+
+        box.replaceChild(newImg, oldImg);
+    }
+</script>
+
+</body>
+</html>

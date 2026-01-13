@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="box" style="height: 100px; width:100px; background-color: green; "></div>
+    <div class="box" style="height: 100px; width:100px; background-color: red; "></div>
+    <div class="box" style="height: 100px; width:100px; background-color: rgb(42, 151, 151); "></div>
+    <script>
+        let boxes = document.getElementsByClassName("box")
+        for ( let box of boxes) {
+          box.addEventListener("click", () => {
+            box.style.backgroundColor = "blue";
+          });
+        }
+    </script>
+</body> 
+</html>

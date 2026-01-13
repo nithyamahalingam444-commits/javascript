@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function countWord(sentence, word) {
+        return sentence.toLowerCase().split(" ").filter(w => w === word.toLowerCase()).length;
+        }
+        document.write(countWord("This is a cow and that is also a cow", "cow"));
+    </script>
+</body>
+</html>

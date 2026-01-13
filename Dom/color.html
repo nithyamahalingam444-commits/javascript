@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head> 
+<body>
+    <div class="box" style="height: 200px; width: 200px; background-color: aqua;"></div><br>
+    <div class="box" style="height: 200px; width: 200px; background-color: brown;"></div>
+    <button onclick="change()">change</button>
+    <script>
+        function change(){
+          let a = document.getElementsByClassName("box")
+            for (i=0;i<a.length;i++){
+            a[i].style.backgroundColor="lightblue";
+          } 
+        }
+        
+
+   </script>
+</body>
+</html>

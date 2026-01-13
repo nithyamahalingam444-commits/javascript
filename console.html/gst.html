@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let price = parseInt(prompt("price amount"))
+        let quantity = parseInt(prompt("quantity"))
+        
+        let total =price*quantity
+        let gst = total*0.12
+        let discount = total*0.05
+        let finalamount = total + gst - discount
+        document.write("Price: ", price,"<br>")
+        document.write("Quantity: ", quantity,"<br>")
+        document.write("Total Amount: ", total,"<br>")
+        document.write("GST(12%): ", gst,"<br>")
+        document.write("Discount: ", discount,"<br>")
+        document.write("Total Amount to Pay: ", finalamount,"<br>")
+    </script>
+</body>
+</html>
